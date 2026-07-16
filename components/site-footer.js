@@ -5,7 +5,7 @@ class SiteFooter extends HTMLElement {
           <div class="container d-flex align-items-center p-2">
               <div class="politica-privacidade">
                   <img alt="logo" class="icone-politica-privacidade" src="./img/politica-privacidade.png"> 
-                  <a href='https://www.linkedin.com/in/luizarodrigues399' class="fw-bold">Política de privacidade</a>
+                  <a href='./paginas/politica-privacidade.html' class="fw-bold">Política de privacidade</a>
               </div>
               <hr class="d-none d-lg-block vertical">
           
