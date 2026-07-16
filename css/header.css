@@ -1,0 +1,57 @@
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding:  0rem 2rem;
+    background: linear-gradient(to right, var(--rosa), var(--roxo));
+}
+
+.topo img {
+    height: 100px;
+}
+
+.navbar {
+    padding:  1rem 2rem !important;
+    background: linear-gradient(to right, var(--roxo-claro), var(--roxo));
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+.navbar i{
+    padding-right: 10px;
+}
+
+/* a tag "a" é inline por padrão, mas inline não funciona com translate (o comportamento 
+     padrão dele é assim mesmo, sem funcionar com o inline. Por isso, coloca-se inline-block, pois esse funciona com todas as 
+     transformações) */
+.navbar li a {
+    display: inline-block; 
+    transition: .5s ease;
+}
+
+.navbar li a:hover {
+    transform: translateY(-5px);
+}
+
+.navbar .drop-menu{
+    background-color: var(--roxo);
+    transition: opacity ease 1s;
+    opacity: 0;
+    z-index: -1;
+}
+
+.navbar .drop-menu.animation{
+    opacity: 1;
+    z-index: 1;
+}
+
+.navbar .drop-menu li{
+    padding: 1em;
+    border-bottom: 1px white solid;
+    font-size: 20px;
+}

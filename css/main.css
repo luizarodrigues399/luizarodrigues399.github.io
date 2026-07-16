@@ -1,0 +1,53 @@
+.main .belo-horizonte,
+.main .sao-paulo,
+.main .mundo,
+.main .brasil{
+    width: 50%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    perspective: 1000px;
+}
+
+.main [class^="background-"] {
+    height: 100%;
+    width: 100%;
+    filter: brightness(40%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.main .background-sao-paulo{
+    background-image: url("../img/sao-paulo.avif");
+}
+
+.main .background-belo-horizonte{
+    background-image: url("../img/belo-horizonte.webp");
+}
+
+.main .background-mundo{
+    background-image: url("../img/mundo.jpg");
+}
+
+.main .background-brasil{
+    background-image: url("../img/brasil.webp");
+}
+
+.background {
+    transition: transform 1s;
+}
+
+.background.flip {
+    transform: rotateY(180deg);
+}
+
+.balao{
+    position: absolute;
+    width: 300px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
