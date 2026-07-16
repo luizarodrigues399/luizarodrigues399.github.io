@@ -4,8 +4,8 @@ class SiteFooter extends HTMLElement {
         <footer>
           <div class="container d-flex align-items-center p-2">
               <div class="politica-privacidade">
-                  <img alt="logo" class="icone-politica-privacidade" src="./img/politica-privacidade.png"> 
-                  <a href='./paginas/politica-privacidade.html' class="fw-bold">Política de privacidade</a>
+                  <img alt="logo" class="icone-politica-privacidade" src="../img/politica-privacidade.png"> 
+                  <a href='../paginas/politica-privacidade.html' class="fw-bold">Política de privacidade</a>
               </div>
               <hr class="d-none d-lg-block vertical">
           

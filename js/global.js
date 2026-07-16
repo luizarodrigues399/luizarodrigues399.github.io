@@ -25,7 +25,7 @@ function verificarQualPagina(){
     if (url.includes("contato")) {
          $(".contato").hide();
     }
-    if (url === '/') {
+    if (url === '/paginas/') {
          $(".home").hide();
     }
 }

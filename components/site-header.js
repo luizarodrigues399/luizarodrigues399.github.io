@@ -4,7 +4,7 @@ class SiteHeader extends HTMLElement {
       <header>
         <div class='topo'>
           <a href="./">
-            <img alt="logo" src="./img/logo-completa.png">
+            <img alt="logo" src="../img/logo-completa.png">
           </a>
 
             <div class="d-md-none sidebar-botao">
@@ -22,7 +22,7 @@ class SiteHeader extends HTMLElement {
               </li>
 
               <li class="sobre">
-                <a href="./sobre.html" class="fs-5">
+                <a href="../paginas/sobre.html" class="fs-5">
                   <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
                   Sobre
                 </a>
@@ -32,15 +32,15 @@ class SiteHeader extends HTMLElement {
                   <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
                   Destinos
                   <ul class="position-absolute p-0 drop-menu">
-                    <li><a href="./belo-horizonte.html">Belo Horizonte</a></li>
-                    <li><a href="./sao-paulo.html">São Paulo</a></li>
-                    <li><a href="./brasil.html">Brasil</a></li>
-                    <li><a href="./mundo.html">Mundo</a></li>
+                    <li><a href="../paginas/belo-horizonte.html">Belo Horizonte</a></li>
+                    <li><a href="../paginas/sao-paulo.html">São Paulo</a></li>
+                    <li><a href="../paginas/brasil.html">Brasil</a></li>
+                    <li><a href="../paginas/mundo.html">Mundo</a></li>
                   </ul>-->
               </li>
 
               <li class="contato">
-                <a href="./contato.html" class="fs-5">
+                <a href="../paginas/contato.html" class="fs-5">
                   <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
                   Contato
                 </a>
@@ -55,14 +55,14 @@ class SiteHeader extends HTMLElement {
         <ul>
           <li class="home">
             <i class="fa fa-home pe-2" aria-hidden="true"></i>
-            <a href="./">Home</a>
+            <a href="../paginas/">Home</a>
           </li>
 
           <hr class="home">
 
           <li class="sobre">
             <i class="fa-solid fa-circle-info pe-2" aria-hidden="true"></i>
-            <a href="./sobre.html">Sobre</a>
+            <a href="../paginas/sobre.html">Sobre</a>
           </li>
 
           <hr class="sobre">
@@ -75,10 +75,10 @@ class SiteHeader extends HTMLElement {
           
           <li class="destinos">
              <ul class="destino-locais">
-              <li><a href="./belo-horizonte.html">Belo Horizonte</a></li>
-              <li><a href="./sao-paulo.html">São Paulo</a></li>
-              <li><a href="./brasil.html">Brasil</a></li>
-              <li><a href="./mundo.html">Mundo</a></li>
+              <li><a href="../paginas/belo-horizonte.html">Belo Horizonte</a></li>
+              <li><a href="../paginas/sao-paulo.html">São Paulo</a></li>
+              <li><a href="../paginas/brasil.html">Brasil</a></li>
+              <li><a href="../paginas/mundo.html">Mundo</a></li>
              </ul>
           </li>
 
@@ -86,7 +86,7 @@ class SiteHeader extends HTMLElement {
 
           <li class="contato">
             <i class="fa-solid fa-phone-volume pe-2" aria-hidden="true"></i>
-            <a href="./contato.html">Contato</a>
+            <a href="../paginas/contato.html">Contato</a>
           </li>
         </ul>
       </aside>
